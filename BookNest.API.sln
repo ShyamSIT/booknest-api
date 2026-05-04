@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookNest.API", "BookNest.API\BookNest.API.csproj", "{DC2C1E09-097F-4F0F-9E8E-ADCF1E47D7FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookNest.Application", "BookNest.Application\BookNest.Application.csproj", "{847111A8-E4AB-4CCB-BC6B-62F5E1B40D22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookNest.Domain", "BookNest.Domain\BookNest.Domain.csproj", "{7B1B7D8E-6DBF-4FD2-9CA1-C5C6F1F3D391}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookNest.Infrastructure", "BookNest.Infrastructure\BookNest.Infrastructure.csproj", "{3BC19357-3271-434A-8E29-850E7FFF73A4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{02EEB65B-DB58-4688-B6F7-B50D4CF7514E}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC2C1E09-097F-4F0F-9E8E-ADCF1E47D7FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC2C1E09-097F-4F0F-9E8E-ADCF1E47D7FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC2C1E09-097F-4F0F-9E8E-ADCF1E47D7FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC2C1E09-097F-4F0F-9E8E-ADCF1E47D7FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{847111A8-E4AB-4CCB-BC6B-62F5E1B40D22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{847111A8-E4AB-4CCB-BC6B-62F5E1B40D22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{847111A8-E4AB-4CCB-BC6B-62F5E1B40D22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{847111A8-E4AB-4CCB-BC6B-62F5E1B40D22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B1B7D8E-6DBF-4FD2-9CA1-C5C6F1F3D391}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B1B7D8E-6DBF-4FD2-9CA1-C5C6F1F3D391}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B1B7D8E-6DBF-4FD2-9CA1-C5C6F1F3D391}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B1B7D8E-6DBF-4FD2-9CA1-C5C6F1F3D391}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BC19357-3271-434A-8E29-850E7FFF73A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BC19357-3271-434A-8E29-850E7FFF73A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BC19357-3271-434A-8E29-850E7FFF73A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BC19357-3271-434A-8E29-850E7FFF73A4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

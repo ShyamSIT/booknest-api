@@ -1,0 +1,16 @@
+
+
+/BookNest.API/obj
+/BookNest.API/bin
+/BookNest.Application/obj
+/BookNest.Application/bin
+/BookNest.Domain/obj
+/BookNest.Domain/bin
+/BookNest.Infrastructure/obj
+/BookNest.Infrastructure/bin
+
+/.vs/BookNest.API/config
+/.vs/BookNest.API/v17
+/.vs/BookNest.API/DesignTimeBuild
+/.vs/BookNest.API/FileContentIndex
+/.vs/ProjectEvaluation
