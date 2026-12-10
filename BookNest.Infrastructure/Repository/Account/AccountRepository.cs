@@ -96,17 +96,30 @@ namespace BookNest.Infrastructure.Repository.Account
             }
             else
             {
-                response.Id = user.Userid;
-
-                // 3. Link provider if not already linked (and it's a local user)
+                // 3. Link provider if not already linked (and it's a local user).
+                // An account already bound to a provider identity must match the immutable provider subject.
                 bool needsSave = false;
-                
+
                 if (string.IsNullOrEmpty(user.Authprovider) || user.Authprovider == "Local")
                 {
                     user.Authprovider = provider;
                     user.Provideruserid = providerUserId;
                     needsSave = true;
                 }
+                else if (!string.Equals(user.Authprovider, provider, StringComparison.OrdinalIgnoreCase)
+                    || (!string.IsNullOrEmpty(user.Provideruserid) && user.Provideruserid != providerUserId))
+                {
+                    response.Success = false;
+                    response.Message = "External identity does not match the linked account";
+                    return response;
+                }
+                else if (string.IsNullOrEmpty(user.Provideruserid))
+                {
+                    user.Provideruserid = providerUserId;
+                    needsSave = true;
+                }
+
+                response.Id = user.Userid;
                 
                 if (!user.Isemailverified)
                 {

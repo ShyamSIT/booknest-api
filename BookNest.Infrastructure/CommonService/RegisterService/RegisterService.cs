@@ -23,6 +23,7 @@ namespace BookNest.Infrastructure.CommonService.RegisterService
             // bind DataConfig from "ConnectionStrings" section
             services.Configure<DataConfig>(configuration.GetSection("ConnectionStrings"));
             services.Configure<JwtConfig>(configuration.GetSection("JwtConfig"));
+            services.Configure<GoogleAuthConfig>(configuration.GetSection("ExternalAuth:Google"));
             services.Configure<SmtpSetting>(configuration.GetSection("SMTPSettings"));
             services.AddScoped<DBContext>();
             services.AddDbContext<AppDbContext>(options =>
